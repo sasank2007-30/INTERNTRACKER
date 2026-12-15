@@ -29,5 +29,11 @@ npm run dev
 cd client
 npm install
 npm run dev
+
 ```
+Open `http://localhost:5173` in your browser.
+
+## Deployment
+- **Backend:** Deploy `server/` on Render and set `MONGO_URI` (MongoDB Atlas) and `JWT_SECRET` in environment variables.
+- **Frontend:** Deploy `client/` on Netlify or Vercel and set `VITE_API_URL` to your Render backend URL + `/api`.
 
